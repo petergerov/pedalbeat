@@ -30,7 +30,13 @@
     .logo:hover { text-decoration: none; }
     .logo img { width: 36px; height: 36px; border-radius: 9px; }
     .wordmark { font-weight: 800; letter-spacing: 0.22em; font-size: 0.95rem; }
-    .back { color: var(--secondary); font-size: 0.9rem; }
+    .nav-links { display: flex; gap: 28px; }
+    .nav-links a { color: var(--secondary); font-size: 0.86rem; font-weight: 500; }
+    .nav-links a:hover { color: var(--text); text-decoration: none; }
+    .nav-links a[aria-current="page"] { color: var(--text); }
+    .pill { display: inline-flex; align-items: center; padding: 9px 20px; border-radius: 999px; font-size: 0.86rem;
+            font-weight: 650; white-space: nowrap; color: #141414; background: linear-gradient(180deg, var(--amber), #f07c10); }
+    .pill:hover { filter: brightness(1.06); text-decoration: none; }
     main { max-width: 780px; margin: 0 auto; padding: 64px 24px 96px; }
     .eyebrow { font-family: var(--mono); font-size: 0.78rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--lcd-text); }
     h1 { font-size: clamp(2rem, 5vw, 2.8rem); letter-spacing: -0.02em; margin: 10px 0 12px; }
@@ -51,13 +57,22 @@
     details li + li { margin-top: 4px; }
     footer { border-top: 1px solid var(--border); padding: 32px 24px 48px; text-align: center; color: var(--muted); font-size: 0.86rem; }
     footer a { color: var(--secondary); margin: 0 10px; }
+    @media (max-width: 900px) { .nav-links { display: none; } .pill { padding: 8px 14px; font-size: 0.8rem; } }
     @media (max-width: 700px) { nav { padding: 0 16px; } main { padding: 44px 16px 72px; } }
   </style>
 </head>
 <body>
 <nav aria-label="Main">
   <a class="logo" href="index.html"><img src="images/web/icon-180.png" alt="" width="36" height="36" /><span class="wordmark">PEDALBEAT</span></a>
-  <a class="back" href="index.html">← Home</a>
+  <div class="nav-links">
+    <a href="index.html#pedal">The pedal</a>
+    <a href="index.html#songs">Songs</a>
+    <a href="index.html#bass">Bass Follow</a>
+    <a href="index.html#kits">Kits</a>
+    <a href="index.html#stage">On stage</a>
+    <a href="faq.html" aria-current="page">FAQ</a>
+  </div>
+  <a class="pill" href="index.html#get">Coming soon</a>
 </nav>
 
 <main>
