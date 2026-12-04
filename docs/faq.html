@@ -3,10 +3,169 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>PedalBeat FAQ</title>
-  <meta name="description" content="Answers about PedalBeat: pedals, hosts, songs, kits, Bass Follow, setlists and requirements." />
+  <title>PedalBeat FAQ — pedals, hosts, kits and Bass Follow</title>
+  <meta name="description" content="PedalBeat FAQ: which MIDI pedals work, Logic, AUM and Loopy Pro, your own MIDI and kits, Bass Follow, setlists and requirements." />
   <link rel="icon" type="image/png" sizes="32x32" href="images/web/favicon-32.png" />
   <link rel="apple-touch-icon" href="images/web/icon-180.png" />
+  <link rel="canonical" href="https://petergerov.github.io/pedalbeat/faq.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="PedalBeat" />
+  <meta property="og:url" content="https://petergerov.github.io/pedalbeat/faq.html" />
+  <meta property="og:title" content="PedalBeat FAQ — pedals, hosts, kits and Bass Follow" />
+  <meta property="og:description" content="PedalBeat FAQ: which MIDI pedals work, Logic, AUM and Loopy Pro, your own MIDI and kits, Bass Follow, setlists and requirements." />
+  <meta property="og:image" content="https://petergerov.github.io/pedalbeat/images/web/og.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="PedalBeat on an iPad: the Live view playing Straight Eights, with a big pedal button — Drums and bass. At your feet." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="PedalBeat FAQ — pedals, hosts, kits and Bass Follow" />
+  <meta name="twitter:description" content="PedalBeat FAQ: which MIDI pedals work, Logic, AUM and Loopy Pro, your own MIDI and kits, Bass Follow, setlists and requirements." />
+  <meta name="twitter:image" content="https://petergerov.github.io/pedalbeat/images/web/og.jpg" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "url": "https://petergerov.github.io/pedalbeat/faq.html",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is PedalBeat?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A drum machine and bass player for guitarists. It plays songs with an intro, parts, fills, a transition and an ending, and you lead it with a foot pedal: tap for a fill, hold for the next part, double-tap for the ending. It runs as an app on Mac and iPad, and as an Audio Unit in hosts such as Logic Pro, MainStage, AUM and Loopy Pro."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which pedals work?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Any footswitch or controller that sends MIDI: a note, a Control Change or a Program Change. In Settings › Pedal & MIDI Control, tap Learn next to an action and press the pedal. On an iPad, Bluetooth MIDI pedals connect in Settings too. Without a pedal, the big buttons on screen do the same."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does a fill always land on time?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. A press with less than a beat left in the bar waits for the next bar, so the fill always ends on the downbeat."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I use my own MIDI grooves?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Import single grooves and fills (file names like Intro, Verse, Fill or Ending put them in place), whole folders of loops, or a complete song in one MIDI file: PedalBeat cuts it into an intro, parts with their fills, a transition and an ending, with the bass line of every section. Edit Song lets you change what plays where."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which drum kits come with it?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A sampled studio kit is built in. More sampled kits — jazz, brushes, a big room kit, cajón, body percussion and others — download from the Kit menu when you want them, and stay on the device. They come from open-licensed sample libraries; Manage Kits shows each kit's credits."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I make my own kit?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, in the Kit Editor (Kit menu › Edit Kit…). Per instrument, take the sound from this kit, from another kit, or from an audio file of your own, then tune, pan and level it. Mute and Solo help you listen while the song plays. Save as New Kit keeps the original as it is; your own kits can be saved again later."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I play PedalBeat's beats with another drum plugin?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. MIDI Out sends every drum hit as a General MIDI note (and the bass line on its own channel). Route PedalBeat's MIDI out to the other instrument in your host and turn on Mute Drum Sound."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I put effects on the drums?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "In a host, PedalBeat has separate outputs for drums, percussion and bass, and for single instruments such as the kick, so each can get its own plugins in the host's mixer. In the PedalBeat app, the Audio Mixer takes any AUv3 effect on every channel, with reverb and delay sends."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What does Bass Follow do?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The bass line moves to the chords you play. PedalBeat hears your guitar on the Side Chain input (or takes chords from a keyboard over MIDI) and reads the song's chord chart along with you, so the bass can change on the beat the next chord comes."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How well does it work?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It is a beta. Clean or lightly driven guitar works best; heavy distortion makes chords harder to recognise. A keyboard over MIDI is exact. The input check in the Bass section shows what PedalBeat hears."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I connect my guitar?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "PedalBeat app: Audio… › Side Chain: pick the interface and its channel. Logic Pro, MainStage: add PedalBeat Drums FX to the guitar's audio track; it hears the guitar and plays drums and bass on top. Or, with PedalBeat as an instrument, set its Side Chain to the guitar track. AUM, Loopy Pro: add PedalBeat Drums FX to the effects of your guitar's input, and route your pedal's MIDI to it. The Bass section's How to Connect shows the steps for each host."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is there a stage view?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. The Live view shows the song, its parts, the tempo and a big pedal, readable from a metre away, with Fill, Next Part, Outro and Accent buttons."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do setlists work?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A setlist holds the songs of a gig in order, each at its tempo. Previous / Next, the pedal or a Program Change step through it. On iPad, setlists sync through your iCloud account, so they are the same on every device."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can Loopy Pro follow PedalBeat's tempo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Turn on MIDI Clock Out (and Clock Also While Stopped) and choose PedalBeat as Loopy Pro's clock source: Loopy takes each song's tempo as soon as you load it."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What do I need?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A Mac with macOS 15 or later, or an iPad with iPadOS 18 or later. A MIDI footswitch is recommended; an audio interface for your guitar if you want Bass Follow or the Audio Mixer's inputs."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does it need the internet?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Everything plays offline. A connection is only used to download extra kits when you choose them, and on iPad to sync setlists through iCloud."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "When can I get it, and what will it cost?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "PedalBeat is almost ready. Availability and pricing will be announced here."
+      }
+    }
+  ]
+}
+  </script>
   <meta name="theme-color" content="#0b0c0e" />
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
